@@ -1,0 +1,18 @@
+# Environments
+.env
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Data
+uploads/*
+!uploads/.gitkeep
+vector_store/*
+!vector_store/.gitkeep
+database/*.db
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
