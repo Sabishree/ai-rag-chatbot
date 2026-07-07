@@ -33,7 +33,7 @@ class Config:
 
     # --- Google Gemini Settings ---
     GOOGLE_API_KEY: str = os.getenv("GOOGLE_API_KEY", "")
-    GEMINI_CHAT_MODEL: str = os.getenv("GEMINI_CHAT_MODEL", "gemini-1.5-flash")
+    GEMINI_CHAT_MODEL: str = os.getenv("GEMINI_CHAT_MODEL", "gemini-2.5-flash")
     GEMINI_EMBEDDING_MODEL: str = _normalize_embedding_model(
         os.getenv("GEMINI_EMBEDDING_MODEL", "embedding-001")
     )
